@@ -1,0 +1,63 @@
+# ============================================
+# .NET / Visual Studio
+# ============================================
+[Bb]in/
+[Oo]bj/
+# Centralized build output
+artifacts/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================
+# Secrets & Config
+# ============================================
+# Ignore user secrets (standard location is usually outside repo, but stay safe)
+secrets.json
+.usersecrets
+
+# Personal Dev settings (keep appsettings.json, but ignore local overrides)
+# Uncomment the line below if you want to keep your local DB strings private
+# appsettings.Development.json
+
+# ============================================
+# Infrastructure & Tooling
+# ============================================
+# Testcontainers / Docker
+.docker/
+testcontainers.log
+
+# IDEs (Rider / VS Code)
+.idea/
+.vscode/
+*.swp
+*.LNK
+
+# ============================================
+# OS Junk
+# ============================================
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ============================================
+# Logs
+# ============================================
+**/logs/**
+*.log
+
+# ============================================
+# MISC
+# ============================================
+.github

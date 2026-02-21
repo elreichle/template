@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/.github/">
+    <File Path="HelpfulCommands.md" />
+  </Folder>
+  <Folder Name="/clients/" />
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="GlobalUsings.cs" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/template.api/template.api.csproj" />
+    <Project Path="src/template.application/template.application.csproj" />
+    <Project Path="src/template.domain/template.domain.csproj" />
+    <Project Path="src/template.infrastructure/template.infrastructure.csproj" />
+    <Project Path="src/template.persist.query/template.persist.query.csproj" />
+    <Project Path="src/template.persist.repo/template.persist.repo.csproj" />
+    <Project Path="src/template.util.converter/template.util.converter.csproj" />
+    <Project Path="src/template.util.updater/template.util.updater.csproj" />
+    <Project Path="src/template.reports/template.reports.csproj" Id="59324e80-a230-44b3-9342-92743d9b62a4" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/template.api_tests/template.api_tests.csproj" />
+    <Project Path="tests/template.integration_tests/template.integration_tests.csproj" />
+    <Project Path="tests/template.unit_tests/template.unit_tests.csproj" />
+  </Folder>
+</Solution>
